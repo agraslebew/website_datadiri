@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Logo sekolah SMP generik</title>
+  <circle cx="64" cy="64" r="62" fill="none" stroke="#1e3a8a" stroke-width="4"/>
+  <path d="M25 51 64 29l39 22v43H25z" fill="#fff" stroke="#1e3a8a" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M18 52 64 25l46 27" fill="none" stroke="#2563eb" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+  <path d="M55 71h18v23H55z" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="3"/>
+  <path d="M34 61h10v10H34zm50 0h10v10H84z" fill="#fbbf24" stroke="#1e3a8a" stroke-width="2"/>
+  <path d="M48 103h32" stroke="#1e3a8a" stroke-linecap="round" stroke-width="4"/>
+  <text x="64" y="119" fill="#1e3a8a" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">SMP</text>
+</svg>
